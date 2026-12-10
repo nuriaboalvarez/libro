@@ -30,4 +30,15 @@ public class Libro {
     public int getNumeroPaginas() {
         return numeroPaginas;
     }
+    
+    public void imprimirDetalles() {
+        System.out.println("--- Detalles del libro ---");
+        System.out.println("Autor: " + autor);
+        System.out.println("Título: " + titulo);
+        System.out.println("Páginas: " + numeroPaginas);
+    }
+    
+    public String getDetalles() {
+        return "Autor: " + autor + " / Título: " + titulo + " / Páginas: " + numeroPaginas;
+    }
 }
