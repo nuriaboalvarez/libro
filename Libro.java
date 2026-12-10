@@ -32,10 +32,7 @@ public class Libro {
     }
     
     public void imprimirDetalles() {
-        System.out.println("--- Detalles del libro ---");
-        System.out.println("Autor: " + autor);
-        System.out.println("Título: " + titulo);
-        System.out.println("Páginas: " + numeroPaginas);
+        System.out.println("Detalles del libro// Autor: " + autor + ". Título: " + titulo + ". Páginas: " + numeroPaginas);
     }
     
     public String getDetalles() {
