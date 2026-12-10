@@ -16,4 +16,12 @@ public class Libro {
     public String getTitulo() {
         return titulo;
     }
+    
+    public void imprimirAutor() {
+        System.out.println("Autor: " + autor);
+    }
+    
+    public void imprimirTitulo() {
+        System.out.println("Título: " + titulo);
+    }
 }
