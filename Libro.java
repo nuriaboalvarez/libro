@@ -3,10 +3,12 @@ public class Libro {
 
     private String autor;
     private String titulo;
+    private int numeroPaginas;
 
-    public Libro(String autorLibro, String tituloLibro) {
+    public Libro(String autorLibro, String tituloLibro, int numeroDePaginas) {
         autor = autorLibro;
         titulo = tituloLibro;
+        numeroPaginas = numeroDePaginas;
     }
     
     public String getAutor() {
@@ -23,5 +25,9 @@ public class Libro {
     
     public void imprimirTitulo() {
         System.out.println("Título: " + titulo);
+    }
+    
+    public int getNumeroPaginas() {
+        return numeroPaginas;
     }
 }
