@@ -10,7 +10,7 @@ public class Libro {
         autor = autorLibro;
         titulo = tituloLibro;
         numeroPaginas = numeroDePaginas;
-        numeroReferencia = ("");
+        numeroReferencia = "";
     }
     
     public String getAutor() {
@@ -34,11 +34,21 @@ public class Libro {
     }
     
     public void imprimirDetalles() {
-        System.out.println("Detalles del libro// Autor: " + autor + ". Título: " + titulo + ". Páginas: " + numeroPaginas);
+        if (numeroReferencia.length() >= 3) {
+            System.out.println("Detalles del libro// Autor: " + autor + ". Título: " + titulo + ". Páginas: " + numeroPaginas + " / Nº Referencia: " + numeroReferencia);
+        }
+        else {
+             System.out.println("Detalles del libro// Autor: " + autor + ". Título: " + titulo + ". Páginas: " + numeroPaginas + " / Nº Referencia: --");
+        }
     }
     
     public String getDetalles() {
-        return "Autor: " + autor + " / Título: " + titulo + " / Páginas: " + numeroPaginas;
+        if (numeroReferencia.length() >= 3) {
+            return "Autor: " + autor + " / Título: " + titulo + " / Páginas: " + numeroPaginas + " / Nº Referencia: " + numeroReferencia;
+        }
+        else {
+            return "Autor: " + autor + " / Título: " + titulo + " / Páginas: " + numeroPaginas + " / Nº Referencia: --";
+        }
     }
     
     public String getNumeroReferencia() {
